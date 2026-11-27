@@ -58,6 +58,9 @@ Created a Bike Sales Dashboard to present the analysis visually and make custome
 
 ## Project Files
 - `Excel Project Dataset.xlsx` – Complete Excel project containing the original dataset, working sheet, Pivot Tables, and dashboard.
+ ## Dashboard Preview
+
+![Bike Sales Dashboard](Dashboard.png)
 
 ## Conclusion
 This project helped me gain practical experience in Excel data cleaning, data analysis, Pivot Tables, and dashboard creation. It also improved my ability to analyze customer data and present insights through visualizations.
